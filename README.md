@@ -1,10 +1,16 @@
 # atlas-094-ignitionguitaramp
 
-THM Ignition guitar amp simulator
+**Hot stack** · Shape a high-gain guitar amp and cabinet.
+
+![Atlas 094 Hot stack CLAP editor with Gain, Low, Mid and Air controls](docs/screenshot.png)
+
+[More in Amps and pedals](https://github.com/offlineartisan/gedk-atlas#amps-and-pedals) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [sdeleon28/IgnitionGuitarAmp](https://github.com/sdeleon28/IgnitionGuitarAmp) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — THM Ignition guitar amp simulator
 
 ## Download (Linux & macOS CLAP)
 
